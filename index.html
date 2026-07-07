@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ========================= -->
+    <!-- Meta Information -->
+    <!-- ========================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task| Smart To-Do List</title>
+
+    <meta name="description"
+        content="Task - Modern JavaScript To-Do List App with CRUD, Local Storage, Search, Filters and Dark Mode.">
+
+    <meta name="keywords"
+        content="Todo App, JavaScript, HTML, CSS, CRUD, Local Storage">
+
+    <meta name="author" content="Sneha Motla">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background"></div>
+
+    <!-- ========================= -->
+    <!-- Header -->
+    <!-- ========================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-list-check"></i>
+
+            <h1>Task</h1>
+
+        </div>
+
+        <button id="themeToggle" aria-label="Toggle Theme">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- Hero -->
+    <!-- ========================= -->
+
+    <section class="hero">
+
+        <h2>Manage Your Daily Tasks Efficiently</h2>
+
+        <p>
+            Stay organized with a beautiful and smart To-Do List application.
+        </p>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Main -->
+    <!-- ========================= -->
+
+    <main class="container">
+
+        <!-- Add Task -->
+        <section class="task-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                maxlength="120"
+                autocomplete="off">
+
+            <button id="addTask">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Task
+
+            </button>
+
+        </section>
+
+        <!-- Search -->
+        <section class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks...">
+
+        </section>
+
+        <!-- Filters -->
+        <section class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <h3 id="totalTasks">0</h3>
+
+                <span>Total Tasks</span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="completedTasks">0</h3>
+
+                <span>Completed</span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="remainingTasks">0</h3>
+
+                <span>Remaining</span>
+
+            </div>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="tasks-section">
+
+            <ul id="taskList">
+
+                <!-- Tasks generated dynamically -->
+
+            </ul>
+
+            <!-- Empty State -->
+
+            <div id="emptyState">
+
+                <i class="fa-solid fa-clipboard-list"></i>
+
+                <h3>No Tasks Found</h3>
+
+                <p>Add your first task to get started.</p>
+
+            </div>
+
+        </section>
+
+        <!-- Bottom Buttons -->
+
+        <section class="actions">
+
+            <button id="deleteCompleted">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Delete Completed
+
+            </button>
+
+            <button id="clearAll">
+
+                <i class="fa-solid fa-broom"></i>
+
+                Clear All
+
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- ========================= -->
+    <!-- Toast -->
+    <!-- ========================= -->
+
+    <div id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastText">
+
+            Task Added Successfully
+
+        </span>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Footer -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Task |
+            Built using HTML5, CSS3 & JavaScript
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
